@@ -1,0 +1,282 @@
+[
+  {
+    "n": 200,
+    "distribution": "random",
+    "algorithm": "RandomizedQS",
+    "mean_seconds": 0.00026163319999999713,
+    "stdev_seconds": 1.5553661681422966e-05
+  },
+  {
+    "n": 200,
+    "distribution": "random",
+    "algorithm": "DeterministicQS(first)",
+    "mean_seconds": 0.00016605819999999938,
+    "stdev_seconds": 1.571015237673051e-05
+  },
+  {
+    "n": 200,
+    "distribution": "sorted",
+    "algorithm": "RandomizedQS",
+    "mean_seconds": 0.00023289160000000141,
+    "stdev_seconds": 1.1567316685386198e-05
+  },
+  {
+    "n": 200,
+    "distribution": "sorted",
+    "algorithm": "DeterministicQS(first)",
+    "mean_seconds": 0.0006308586000000005,
+    "stdev_seconds": 1.131092349456919e-05
+  },
+  {
+    "n": 200,
+    "distribution": "reverse",
+    "algorithm": "RandomizedQS",
+    "mean_seconds": 0.00022786680000000116,
+    "stdev_seconds": 5.041517499717847e-06
+  },
+  {
+    "n": 200,
+    "distribution": "reverse",
+    "algorithm": "DeterministicQS(first)",
+    "mean_seconds": 0.0011861665999999993,
+    "stdev_seconds": 0.00011545229308810231
+  },
+  {
+    "n": 200,
+    "distribution": "repeated",
+    "algorithm": "RandomizedQS",
+    "mean_seconds": 0.00027492500000000084,
+    "stdev_seconds": 1.0308713620041274e-05
+  },
+  {
+    "n": 200,
+    "distribution": "repeated",
+    "algorithm": "DeterministicQS(first)",
+    "mean_seconds": 0.00017587480000000045,
+    "stdev_seconds": 3.925372428192714e-06
+  },
+  {
+    "n": 800,
+    "distribution": "random",
+    "algorithm": "RandomizedQS",
+    "mean_seconds": 0.001038883800000004,
+    "stdev_seconds": 3.484930521115213e-05
+  },
+  {
+    "n": 800,
+    "distribution": "random",
+    "algorithm": "DeterministicQS(first)",
+    "mean_seconds": 0.0007505583999999899,
+    "stdev_seconds": 2.022133355642028e-05
+  },
+  {
+    "n": 800,
+    "distribution": "sorted",
+    "algorithm": "RandomizedQS",
+    "mean_seconds": 0.0009805501999999994,
+    "stdev_seconds": 6.409974618670076e-05
+  },
+  {
+    "n": 800,
+    "distribution": "sorted",
+    "algorithm": "DeterministicQS(first)",
+    "mean_seconds": 0.0089589998,
+    "stdev_seconds": 0.0003033383101698399
+  },
+  {
+    "n": 800,
+    "distribution": "reverse",
+    "algorithm": "RandomizedQS",
+    "mean_seconds": 0.0009099915999999875,
+    "stdev_seconds": 3.100655282839803e-05
+  },
+  {
+    "n": 800,
+    "distribution": "reverse",
+    "algorithm": "DeterministicQS(first)",
+    "mean_seconds": 0.016927049800000003,
+    "stdev_seconds": 0.0002969423281854504
+  },
+  {
+    "n": 800,
+    "distribution": "repeated",
+    "algorithm": "RandomizedQS",
+    "mean_seconds": 0.0016777415999999934,
+    "stdev_seconds": 1.5529542823273493e-05
+  },
+  {
+    "n": 800,
+    "distribution": "repeated",
+    "algorithm": "DeterministicQS(first)",
+    "mean_seconds": 0.0012856335999999913,
+    "stdev_seconds": 2.094899232183879e-05
+  },
+  {
+    "n": 1600,
+    "distribution": "random",
+    "algorithm": "RandomizedQS",
+    "mean_seconds": 0.0020433915999999996,
+    "stdev_seconds": 1.912917028518161e-05
+  },
+  {
+    "n": 1600,
+    "distribution": "random",
+    "algorithm": "DeterministicQS(first)",
+    "mean_seconds": 0.0014983584000000105,
+    "stdev_seconds": 1.1689833972313382e-05
+  },
+  {
+    "n": 1600,
+    "distribution": "sorted",
+    "algorithm": "RandomizedQS",
+    "mean_seconds": 0.001966075200000006,
+    "stdev_seconds": 0.00010490026247202498
+  },
+  {
+    "n": 1600,
+    "distribution": "sorted",
+    "algorithm": "DeterministicQS(first)",
+    "mean_seconds": 0.0348618834,
+    "stdev_seconds": 0.00012107293436726095
+  },
+  {
+    "n": 1600,
+    "distribution": "reverse",
+    "algorithm": "RandomizedQS",
+    "mean_seconds": 0.001982516999999995,
+    "stdev_seconds": 5.5912015828439704e-05
+  },
+  {
+    "n": 1600,
+    "distribution": "reverse",
+    "algorithm": "DeterministicQS(first)",
+    "mean_seconds": 0.0680028252,
+    "stdev_seconds": 0.0012707820439120136
+  },
+  {
+    "n": 1600,
+    "distribution": "repeated",
+    "algorithm": "RandomizedQS",
+    "mean_seconds": 0.005062358399999955,
+    "stdev_seconds": 8.616202153097239e-05
+  },
+  {
+    "n": 1600,
+    "distribution": "repeated",
+    "algorithm": "DeterministicQS(first)",
+    "mean_seconds": 0.004301424999999992,
+    "stdev_seconds": 4.032689515078631e-05
+  },
+  {
+    "n": 3200,
+    "distribution": "random",
+    "algorithm": "RandomizedQS",
+    "mean_seconds": 0.004340758199999994,
+    "stdev_seconds": 8.867216780477559e-05
+  },
+  {
+    "n": 3200,
+    "distribution": "random",
+    "algorithm": "DeterministicQS(first)",
+    "mean_seconds": 0.003288100000000016,
+    "stdev_seconds": 0.00015164987256007794
+  },
+  {
+    "n": 3200,
+    "distribution": "sorted",
+    "algorithm": "RandomizedQS",
+    "mean_seconds": 0.004421441800000014,
+    "stdev_seconds": 4.569130583821908e-05
+  },
+  {
+    "n": 3200,
+    "distribution": "sorted",
+    "algorithm": "DeterministicQS(first)",
+    "mean_seconds": 0.13976100819999993,
+    "stdev_seconds": 0.0008672996074919162
+  },
+  {
+    "n": 3200,
+    "distribution": "reverse",
+    "algorithm": "RandomizedQS",
+    "mean_seconds": 0.004329999999999989,
+    "stdev_seconds": 0.0001577254151032544
+  },
+  {
+    "n": 3200,
+    "distribution": "reverse",
+    "algorithm": "DeterministicQS(first)",
+    "mean_seconds": 0.27247925019999986,
+    "stdev_seconds": 0.0034268187435916165
+  },
+  {
+    "n": 3200,
+    "distribution": "repeated",
+    "algorithm": "RandomizedQS",
+    "mean_seconds": 0.01682050840000011,
+    "stdev_seconds": 0.0003834413220882508
+  },
+  {
+    "n": 3200,
+    "distribution": "repeated",
+    "algorithm": "DeterministicQS(first)",
+    "mean_seconds": 0.015057941400000007,
+    "stdev_seconds": 0.00010718677722245417
+  },
+  {
+    "n": 6400,
+    "distribution": "random",
+    "algorithm": "RandomizedQS",
+    "mean_seconds": 0.00914264160000009,
+    "stdev_seconds": 0.00015125699615162278
+  },
+  {
+    "n": 6400,
+    "distribution": "random",
+    "algorithm": "DeterministicQS(first)",
+    "mean_seconds": 0.007140674999999863,
+    "stdev_seconds": 0.00033323119405988553
+  },
+  {
+    "n": 6400,
+    "distribution": "sorted",
+    "algorithm": "RandomizedQS",
+    "mean_seconds": 0.008898033400000126,
+    "stdev_seconds": 0.00038602549435662494
+  },
+  {
+    "n": 6400,
+    "distribution": "sorted",
+    "algorithm": "DeterministicQS(first)",
+    "mean_seconds": 0.5701349830000001,
+    "stdev_seconds": 0.010436978731993247
+  },
+  {
+    "n": 6400,
+    "distribution": "reverse",
+    "algorithm": "RandomizedQS",
+    "mean_seconds": 0.009097841600000045,
+    "stdev_seconds": 0.0002581160052541382
+  },
+  {
+    "n": 6400,
+    "distribution": "reverse",
+    "algorithm": "DeterministicQS(first)",
+    "mean_seconds": 1.0981046999999995,
+    "stdev_seconds": 0.005219105361000203
+  },
+  {
+    "n": 6400,
+    "distribution": "repeated",
+    "algorithm": "RandomizedQS",
+    "mean_seconds": 0.0609327915999998,
+    "stdev_seconds": 0.0002587559165724502
+  },
+  {
+    "n": 6400,
+    "distribution": "repeated",
+    "algorithm": "DeterministicQS(first)",
+    "mean_seconds": 0.05777043319999962,
+    "stdev_seconds": 0.00022985665839512915
+  }
+]
